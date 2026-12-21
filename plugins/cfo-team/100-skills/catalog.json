@@ -1,0 +1,1002 @@
+[
+ {
+  "id": "001",
+  "slug": "month-close-checklist",
+  "name": "월 결산 체크리스트",
+  "cat": "01-accounting",
+  "catname": "회계 · 결산",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "002",
+  "slug": "account-classify",
+  "name": "거래 계정 분류",
+  "cat": "01-accounting",
+  "catname": "회계 · 결산",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "003",
+  "slug": "evidence-organize",
+  "name": "증빙 정리 · 누락 찾기",
+  "cat": "01-accounting",
+  "catname": "회계 · 결산",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "004",
+  "slug": "card-statement-sort",
+  "name": "법인카드 내역 정리",
+  "cat": "01-accounting",
+  "catname": "회계 · 결산",
+  "gate": false,
+  "pii": true,
+  "mutating": false
+ },
+ {
+  "id": "005",
+  "slug": "bank-reconciliation",
+  "name": "통장 · 장부 대사",
+  "cat": "01-accounting",
+  "catname": "회계 · 결산",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "006",
+  "slug": "income-statement-explain",
+  "name": "손익계산서 풀이",
+  "cat": "01-accounting",
+  "catname": "회계 · 결산",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "007",
+  "slug": "balance-sheet-explain",
+  "name": "재무상태표 풀이",
+  "cat": "01-accounting",
+  "catname": "회계 · 결산",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "008",
+  "slug": "depreciation-schedule",
+  "name": "감가상각 일정표",
+  "cat": "01-accounting",
+  "catname": "회계 · 결산",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "009",
+  "slug": "accrual-prepaid",
+  "name": "미지급 · 선급 정리",
+  "cat": "01-accounting",
+  "catname": "회계 · 결산",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "010",
+  "slug": "close-report",
+  "name": "결산 마감 보고",
+  "cat": "01-accounting",
+  "catname": "회계 · 결산",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "011",
+  "slug": "13week-cashflow",
+  "name": "13주 현금흐름표",
+  "cat": "02-cash",
+  "catname": "현금 · 자금",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "012",
+  "slug": "daily-cash-position",
+  "name": "일일 자금 현황",
+  "cat": "02-cash",
+  "catname": "현금 · 자금",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "013",
+  "slug": "payment-schedule",
+  "name": "지급 일정 관리",
+  "cat": "02-cash",
+  "catname": "현금 · 자금",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "014",
+  "slug": "collection-matching",
+  "name": "입금 확인 · 매칭",
+  "cat": "02-cash",
+  "catname": "현금 · 자금",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "015",
+  "slug": "working-capital",
+  "name": "운전자본 분석",
+  "cat": "02-cash",
+  "catname": "현금 · 자금",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "016",
+  "slug": "bank-account-structure",
+  "name": "통장 구조 설계",
+  "cat": "02-cash",
+  "catname": "현금 · 자금",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "017",
+  "slug": "cash-buffer-plan",
+  "name": "비상 자금 계획",
+  "cat": "02-cash",
+  "catname": "현금 · 자금",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "018",
+  "slug": "idle-cash",
+  "name": "여유 자금 운용 정리",
+  "cat": "02-cash",
+  "catname": "현금 · 자금",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "019",
+  "slug": "credit-line",
+  "name": "대출 · 한도 관리",
+  "cat": "02-cash",
+  "catname": "현금 · 자금",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "020",
+  "slug": "cash-crunch-playbook",
+  "name": "자금 부족 대응",
+  "cat": "02-cash",
+  "catname": "현금 · 자금",
+  "gate": true,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "021",
+  "slug": "annual-budget",
+  "name": "연간 예산 편성",
+  "cat": "03-planning",
+  "catname": "예산 · 계획",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "022",
+  "slug": "budget-request-review",
+  "name": "예산 요청 검토",
+  "cat": "03-planning",
+  "catname": "예산 · 계획",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "023",
+  "slug": "budget-vs-actual",
+  "name": "예산 대비 실적",
+  "cat": "03-planning",
+  "catname": "예산 · 계획",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "024",
+  "slug": "rolling-forecast",
+  "name": "롤링 포캐스트",
+  "cat": "03-planning",
+  "catname": "예산 · 계획",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "025",
+  "slug": "break-even",
+  "name": "손익분기점 계산",
+  "cat": "03-planning",
+  "catname": "예산 · 계획",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "026",
+  "slug": "scenario-pnl",
+  "name": "시나리오별 손익",
+  "cat": "03-planning",
+  "catname": "예산 · 계획",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "027",
+  "slug": "headcount-cost-plan",
+  "name": "인건비 계획",
+  "cat": "03-planning",
+  "catname": "예산 · 계획",
+  "gate": false,
+  "pii": true,
+  "mutating": false
+ },
+ {
+  "id": "028",
+  "slug": "new-business-model",
+  "name": "신규 사업 손익 모델",
+  "cat": "03-planning",
+  "catname": "예산 · 계획",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "029",
+  "slug": "three-year-plan",
+  "name": "3개년 재무 계획",
+  "cat": "03-planning",
+  "catname": "예산 · 계획",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "030",
+  "slug": "capex-decision",
+  "name": "투자 집행 판단",
+  "cat": "03-planning",
+  "catname": "예산 · 계획",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "031",
+  "slug": "product-profitability",
+  "name": "상품별 수익성",
+  "cat": "04-profitability",
+  "catname": "매출 · 수익성",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "032",
+  "slug": "customer-profitability",
+  "name": "고객별 수익성",
+  "cat": "04-profitability",
+  "catname": "매출 · 수익성",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "033",
+  "slug": "channel-profitability",
+  "name": "채널별 수익성",
+  "cat": "04-profitability",
+  "catname": "매출 · 수익성",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "034",
+  "slug": "price-increase-impact",
+  "name": "가격 인상 영향",
+  "cat": "04-profitability",
+  "catname": "매출 · 수익성",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "035",
+  "slug": "promotion-pnl",
+  "name": "할인 · 프로모션 손익",
+  "cat": "04-profitability",
+  "catname": "매출 · 수익성",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "036",
+  "slug": "contribution-margin",
+  "name": "공헌이익 분석",
+  "cat": "04-profitability",
+  "catname": "매출 · 수익성",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "037",
+  "slug": "revenue-recognition",
+  "name": "매출 인식 기준 정리",
+  "cat": "04-profitability",
+  "catname": "매출 · 수익성",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "038",
+  "slug": "subscription-metrics",
+  "name": "구독 지표 (MRR · 이탈)",
+  "cat": "04-profitability",
+  "catname": "매출 · 수익성",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "039",
+  "slug": "revenue-concentration",
+  "name": "매출 집중도 위험",
+  "cat": "04-profitability",
+  "catname": "매출 · 수익성",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "040",
+  "slug": "quote-margin-check",
+  "name": "견적 마진 점검",
+  "cat": "04-profitability",
+  "catname": "매출 · 수익성",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "041",
+  "slug": "cost-cut-candidates",
+  "name": "비용 절감 후보",
+  "cat": "05-cost",
+  "catname": "비용 · 구매",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "042",
+  "slug": "saas-cleanup",
+  "name": "구독 서비스 정리",
+  "cat": "05-cost",
+  "catname": "비용 · 구매",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "043",
+  "slug": "vendor-price-compare",
+  "name": "거래처 단가 비교",
+  "cat": "05-cost",
+  "catname": "비용 · 구매",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "044",
+  "slug": "purchase-approval-rules",
+  "name": "구매 승인 규칙",
+  "cat": "05-cost",
+  "catname": "비용 · 구매",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "045",
+  "slug": "expense-policy",
+  "name": "경비 정산 규정",
+  "cat": "05-cost",
+  "catname": "비용 · 구매",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "046",
+  "slug": "expense-claim-check",
+  "name": "경비 청구 점검",
+  "cat": "05-cost",
+  "catname": "비용 · 구매",
+  "gate": false,
+  "pii": true,
+  "mutating": false
+ },
+ {
+  "id": "047",
+  "slug": "outsourcing-cost",
+  "name": "외주비 관리",
+  "cat": "05-cost",
+  "catname": "비용 · 구매",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "048",
+  "slug": "fixed-variable-split",
+  "name": "고정비 · 변동비 분리",
+  "cat": "05-cost",
+  "catname": "비용 · 구매",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "049",
+  "slug": "unit-cost-calc",
+  "name": "원가 계산",
+  "cat": "05-cost",
+  "catname": "비용 · 구매",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "050",
+  "slug": "inventory-turnover",
+  "name": "재고 회전 · 원가",
+  "cat": "05-cost",
+  "catname": "비용 · 구매",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "051",
+  "slug": "vat-prep",
+  "name": "부가세 신고 준비",
+  "cat": "06-tax",
+  "catname": "세무",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "052",
+  "slug": "withholding-calendar",
+  "name": "원천세 · 4대보험 일정",
+  "cat": "06-tax",
+  "catname": "세무",
+  "gate": false,
+  "pii": true,
+  "mutating": false
+ },
+ {
+  "id": "053",
+  "slug": "corporate-tax-prep",
+  "name": "법인세 · 종소세 준비 자료",
+  "cat": "06-tax",
+  "catname": "세무",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "054",
+  "slug": "tax-invoice-check",
+  "name": "세금계산서 발행 · 수취 점검",
+  "cat": "06-tax",
+  "catname": "세무",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "055",
+  "slug": "tax-calendar",
+  "name": "세무 일정표",
+  "cat": "06-tax",
+  "catname": "세무",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "056",
+  "slug": "tax-saving-checklist",
+  "name": "절세 체크리스트",
+  "cat": "06-tax",
+  "catname": "세무",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "057",
+  "slug": "tax-credit-candidates",
+  "name": "세액공제 · 감면 후보",
+  "cat": "06-tax",
+  "catname": "세무",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "058",
+  "slug": "tax-agent-questions",
+  "name": "세무 대리인 질문지",
+  "cat": "06-tax",
+  "catname": "세무",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "059",
+  "slug": "penalty-risk-check",
+  "name": "가산세 위험 점검",
+  "cat": "06-tax",
+  "catname": "세무",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "060",
+  "slug": "tax-audit-prep",
+  "name": "세무조사 대비 자료",
+  "cat": "06-tax",
+  "catname": "세무",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "061",
+  "slug": "monthly-finance-report",
+  "name": "월간 재무 보고서",
+  "cat": "07-reporting",
+  "catname": "재무 보고",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "062",
+  "slug": "ceo-finance-onepager",
+  "name": "대표용 재무 1장",
+  "cat": "07-reporting",
+  "catname": "재무 보고",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "063",
+  "slug": "board-finance-report",
+  "name": "이사회 재무 보고",
+  "cat": "07-reporting",
+  "catname": "재무 보고",
+  "gate": true,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "064",
+  "slug": "investor-finance-update",
+  "name": "투자자 재무 업데이트",
+  "cat": "07-reporting",
+  "catname": "재무 보고",
+  "gate": true,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "065",
+  "slug": "bank-submission-pack",
+  "name": "은행 제출 자료",
+  "cat": "07-reporting",
+  "catname": "재무 보고",
+  "gate": true,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "066",
+  "slug": "finance-dashboard",
+  "name": "재무 대시보드",
+  "cat": "07-reporting",
+  "catname": "재무 보고",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "067",
+  "slug": "quarterly-review",
+  "name": "분기 재무 리뷰",
+  "cat": "07-reporting",
+  "catname": "재무 보고",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "068",
+  "slug": "annual-finance-review",
+  "name": "연간 재무 리뷰",
+  "cat": "07-reporting",
+  "catname": "재무 보고",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "069",
+  "slug": "audit-support",
+  "name": "외부 감사 대응 자료",
+  "cat": "07-reporting",
+  "catname": "재무 보고",
+  "gate": true,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "070",
+  "slug": "finance-glossary",
+  "name": "재무 용어 풀이",
+  "cat": "07-reporting",
+  "catname": "재무 보고",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "071",
+  "slug": "funding-options",
+  "name": "자금 조달 방법 비교",
+  "cat": "08-funding",
+  "catname": "자금 조달 · 투자",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "072",
+  "slug": "policy-loan-application",
+  "name": "정책자금 · 보증 신청",
+  "cat": "08-funding",
+  "catname": "자금 조달 · 투자",
+  "gate": true,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "073",
+  "slug": "fundraising-model",
+  "name": "투자 유치 재무 모델",
+  "cat": "08-funding",
+  "catname": "자금 조달 · 투자",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "074",
+  "slug": "valuation-basics",
+  "name": "기업가치 기초 계산",
+  "cat": "08-funding",
+  "catname": "자금 조달 · 투자",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "075",
+  "slug": "cap-table",
+  "name": "지분 구조표 관리",
+  "cat": "08-funding",
+  "catname": "자금 조달 · 투자",
+  "gate": false,
+  "pii": true,
+  "mutating": false
+ },
+ {
+  "id": "076",
+  "slug": "term-sheet-review",
+  "name": "투자 조건 정리",
+  "cat": "08-funding",
+  "catname": "자금 조달 · 투자",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "077",
+  "slug": "data-room",
+  "name": "실사 자료실 목록",
+  "cat": "08-funding",
+  "catname": "자금 조달 · 투자",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "078",
+  "slug": "loan-repayment-plan",
+  "name": "대출 상환 계획",
+  "cat": "08-funding",
+  "catname": "자금 조달 · 투자",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "079",
+  "slug": "grant-settlement",
+  "name": "지원사업 정산",
+  "cat": "08-funding",
+  "catname": "자금 조달 · 투자",
+  "gate": true,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "080",
+  "slug": "investor-qa-prep",
+  "name": "투자자 재무 질문 대비",
+  "cat": "08-funding",
+  "catname": "자금 조달 · 투자",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "081",
+  "slug": "approval-matrix",
+  "name": "결재 · 승인 권한표",
+  "cat": "09-control",
+  "catname": "내부통제 · 리스크",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "082",
+  "slug": "disbursement-flow",
+  "name": "지출 결의 흐름",
+  "cat": "09-control",
+  "catname": "내부통제 · 리스크",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "083",
+  "slug": "segregation-check",
+  "name": "업무 분리 점검",
+  "cat": "09-control",
+  "catname": "내부통제 · 리스크",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "084",
+  "slug": "anomaly-transactions",
+  "name": "이상 거래 찾기",
+  "cat": "09-control",
+  "catname": "내부통제 · 리스크",
+  "gate": false,
+  "pii": true,
+  "mutating": false
+ },
+ {
+  "id": "085",
+  "slug": "contract-payment-terms",
+  "name": "계약 지급 조건 점검",
+  "cat": "09-control",
+  "catname": "내부통제 · 리스크",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "086",
+  "slug": "fx-rate-risk",
+  "name": "환율 · 금리 위험",
+  "cat": "09-control",
+  "catname": "내부통제 · 리스크",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "087",
+  "slug": "counterparty-credit",
+  "name": "거래처 신용 점검",
+  "cat": "09-control",
+  "catname": "내부통제 · 리스크",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "088",
+  "slug": "finance-risk-register",
+  "name": "재무 리스크 등록부",
+  "cat": "09-control",
+  "catname": "내부통제 · 리스크",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "089",
+  "slug": "fraud-prevention",
+  "name": "횡령 · 부정 예방 점검",
+  "cat": "09-control",
+  "catname": "내부통제 · 리스크",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "090",
+  "slug": "finance-policy",
+  "name": "재무 규정집",
+  "cat": "09-control",
+  "catname": "내부통제 · 리스크",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "091",
+  "slug": "finance-calendar",
+  "name": "재무 업무 달력",
+  "cat": "10-finance-ops",
+  "catname": "재무 운영 · 자동화",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "092",
+  "slug": "finance-sop",
+  "name": "재무 업무 매뉴얼",
+  "cat": "10-finance-ops",
+  "catname": "재무 운영 · 자동화",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "093",
+  "slug": "finance-tool-stack",
+  "name": "회계 도구 정리",
+  "cat": "10-finance-ops",
+  "catname": "재무 운영 · 자동화",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "094",
+  "slug": "finance-automation",
+  "name": "재무 자동화 후보",
+  "cat": "10-finance-ops",
+  "catname": "재무 운영 · 자동화",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "095",
+  "slug": "data-integrity-check",
+  "name": "장부 · 자료 정합 점검",
+  "cat": "10-finance-ops",
+  "catname": "재무 운영 · 자동화",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "096",
+  "slug": "finance-handover",
+  "name": "재무 인수인계",
+  "cat": "10-finance-ops",
+  "catname": "재무 운영 · 자동화",
+  "gate": false,
+  "pii": true,
+  "mutating": false
+ },
+ {
+  "id": "097",
+  "slug": "accountant-collab",
+  "name": "세무사 · 회계사 협업",
+  "cat": "10-finance-ops",
+  "catname": "재무 운영 · 자동화",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "098",
+  "slug": "finance-team-design",
+  "name": "재무 담당 편성",
+  "cat": "10-finance-ops",
+  "catname": "재무 운영 · 자동화",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "099",
+  "slug": "employee-finance-faq",
+  "name": "직원 재무 질문 답변집",
+  "cat": "10-finance-ops",
+  "catname": "재무 운영 · 자동화",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ },
+ {
+  "id": "100",
+  "slug": "cfo-prompt-refiner",
+  "name": "재무 프롬프트 다듬기",
+  "cat": "10-finance-ops",
+  "catname": "재무 운영 · 자동화",
+  "gate": false,
+  "pii": false,
+  "mutating": false
+ }
+]

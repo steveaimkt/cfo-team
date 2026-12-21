@@ -1,0 +1,16 @@
+{
+  "name": "cfo-team",
+  "owner": { "name": "WMBB", "url": "https://github.com/steveaimkt" },
+  "plugins": [
+    {
+      "name": "cfo-team",
+      "source": "./plugins/cfo-team",
+      "description": "「CFO팀 업무 시작하자」 한마디면 된다. AI 재무실장이 재무 업무 100개 중 맞는 것을 골라 계획하고, 대외 제출 · 현금 위기 문서는 AI 재무검토자가 보고, 결과를 파일로 남긴다.",
+      "category": "productivity",
+      "version": "0.1.0",
+      "author": { "name": "WMBB" },
+      "license": "MIT"
+    }
+  ],
+  "description": "회사 재무 업무 스킬 100개를 갖춘 CFO팀. 결산 · 현금 · 예산 · 세무 · 보고를 대표가 숫자를 몰라도 돌게 한다."
+}
