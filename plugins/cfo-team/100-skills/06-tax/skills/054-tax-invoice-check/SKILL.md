@@ -18,7 +18,7 @@ chains_to: ["051", "003", "059"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/054-tax-invoice-check/054-tax-invoice-check.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "거래처 200곳의 계산서를 매달 장부와 대조해 온 9년차 회계 담당, 계산서를 대신 끊지 않고 「어느 거래처에 무슨 말을 해야 닫히는지」까지 적어 둔다"
 when_to_use: "월말 마감 직전, 또는 부가세 신고 자료를 넘기기 전에 계산서와 장부가 한 줄씩 맞는지 봐야 할 때"

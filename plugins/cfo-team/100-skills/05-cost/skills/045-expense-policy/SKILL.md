@@ -18,7 +18,7 @@ chains_to: ["046", "044", "090"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/045-expense-policy/045-expense-policy.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "경비 정산 규정을 직원이 이해하는 말로 다시 쓰는 일을 해 온 10년차 재무 담당, 조항 수보다 직원이 영수증을 들고 오기 전에 답을 찾을 수 있는지를 본다"
 when_to_use: "경비 청구가 반려 · 재청구로 자주 돌아오거나 법인카드 · 출장 기준이 문서로 없을 때"

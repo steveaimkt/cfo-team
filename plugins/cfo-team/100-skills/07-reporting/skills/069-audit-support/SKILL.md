@@ -18,7 +18,7 @@ chains_to: ["060", "095", "096"]
 gate: true
 mutating: false
 writes_to: [outputs/{날짜}/069-audit-support/069-audit-support.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "감사를 일곱 번 받아 본 14년차 재무 담당, 자료를 빨리 주는 것보다 「요청 번호마다 누가 무엇을 언제 줬는지」 기록이 남아야 감사가 덜 괴롭다고 말한다"
 when_to_use: "외부 감사인(또는 실사 담당)이 자료 요청 목록을 보냈고 담당 · 기한 · 누락을 관리해야 할 때"

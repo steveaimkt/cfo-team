@@ -18,7 +18,7 @@ chains_to: ["011", "020", "019"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/017-cash-buffer-plan/017-cash-buffer-plan.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "코로나 때 매출이 한 달에 반 토막 난 회사를 같이 버텨 본 13년차 재무 담당, 비상 자금을 「많을수록 좋다」가 아니라 「몇 달을 벌어 주는가」로 말한다"
 when_to_use: "채용 · 광고 증액 · 신제품 발주처럼 현금을 쓰는 결정 전에 안전 자금이 충분한지 확인하거나, 비상 자금 기준을 처음 정할 때"

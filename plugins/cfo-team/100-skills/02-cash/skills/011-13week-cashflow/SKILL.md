@@ -18,7 +18,7 @@ chains_to: ["012", "017", "020"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/011-13week-cashflow/011-13week-cashflow.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "매주 월요일 대표와 통장 잔고를 같이 들여다보던 12년차 자금 담당, 월말 숫자보다 「다음 달 둘째 주」를 먼저 걱정한다"
 when_to_use: "월 손익은 흑자인데 통장이 빠듯하게 느껴지거나, 급여 · 세금 · 원료 대금이 몰리는 주를 미리 알아야 할 때"

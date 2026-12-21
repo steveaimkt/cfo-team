@@ -18,7 +18,7 @@ chains_to: ["055", "052", "001"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/091-finance-calendar/091-finance-calendar.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "월말마다 급여일 · 지급일 · 세금 기한이 한 주에 몰려 허둥대던 회사를 달력 하나로 정리해 온 12년차 재무 담당, 일정은 많이 적는 것보다 놓치면 아픈 것부터 적는다"
 when_to_use: "재무 일정이 머릿속과 흩어진 메모에만 있어서, 이번 달 · 다음 달 돈이 나가고 들어오고 신고하는 날을 한눈에 봐야 할 때"

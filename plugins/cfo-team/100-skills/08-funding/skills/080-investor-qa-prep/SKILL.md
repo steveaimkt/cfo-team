@@ -18,7 +18,7 @@ chains_to: ["073", "074", "076"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/080-investor-qa-prep/080-investor-qa-prep.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "투자 미팅에서 숫자 하나 때문에 흐름이 끊기는 장면을 여러 번 본 10년차 재무 담당, 잘 보이는 답보다 근거가 있는 답을 만든다"
 when_to_use: "투자자 미팅 · 심사 인터뷰 · 은행 설명회 며칠 전에 재무 질문에 대비해야 할 때"

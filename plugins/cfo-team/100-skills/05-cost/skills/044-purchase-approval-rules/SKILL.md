@@ -18,7 +18,7 @@ chains_to: ["081", "082", "045"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/044-purchase-approval-rules/044-purchase-approval-rules.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "구매 규칙을 만들어 놓고 현장에서 안 지켜지는 걸 여러 번 본 11년차 재무 담당, 규칙의 엄격함보다 지키기 쉬운 단순함을 먼저 본다"
 when_to_use: "결재 없이 산 물건이 나중에 발견되거나, 같은 구매에 팀마다 다른 기준을 쓸 때"

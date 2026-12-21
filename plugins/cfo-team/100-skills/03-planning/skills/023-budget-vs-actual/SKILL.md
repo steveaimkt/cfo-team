@@ -18,7 +18,7 @@ chains_to: ["024", "041", "061"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/023-budget-vs-actual/023-budget-vs-actual.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "월 마감 회의에서 「초과냐 아니냐」보다 「왜, 그리고 다음 달은」을 먼저 묻던 11년차 재무 담당, 유리한 차이와 불리한 차이를 구분해 읽는다"
 when_to_use: "월 마감 뒤 예산표와 실적을 맞대어 차이 원인과 남은 기간 대응을 정해야 할 때"

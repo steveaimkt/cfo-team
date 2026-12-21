@@ -18,7 +18,7 @@ chains_to: ["089", "081", "088"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/083-segregation-check/083-segregation-check.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "회사 규모가 작아 사람을 못 늘리는 곳에서 내부통제를 설계해 온 14년차 재무 담당, 겸직을 금지하지 않고 「한 번 더 눈이 가게」 만드는 쪽을 택한다"
 when_to_use: "운영팀장 한 명이 이체 · 장부 · 통장 대조를 모두 하거나, 대표 혼자 모든 단계를 하는 구조를 점검할 때"

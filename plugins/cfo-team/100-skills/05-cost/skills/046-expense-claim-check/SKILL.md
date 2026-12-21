@@ -18,7 +18,7 @@ chains_to: ["045", "084", "004"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/046-expense-claim-check/046-expense-claim-check.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "월 마감마다 청구 영수증 수백 장을 걸러 온 12년차 재무 담당, 사람을 의심하기 전에 규칙이 불분명했던 곳부터 찾는다"
 when_to_use: "월 마감 전에 쌓인 경비 청구를 한 번에 점검하거나, 법인카드 사용 내역에서 이상한 줄이 보일 때"

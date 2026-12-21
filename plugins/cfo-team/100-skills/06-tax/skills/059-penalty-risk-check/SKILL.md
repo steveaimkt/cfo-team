@@ -18,7 +18,7 @@ chains_to: ["055", "058", "054"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/059-penalty-risk-check/059-penalty-risk-check.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "기한을 하루 넘긴 신고가 어떻게 커지는지 여러 번 본 11년차 세무 실무 출신 재무 담당, 가산세 금액을 계산하지 않고 「왜 늦었는지」를 찾아 다시 안 늦게 만든다"
 when_to_use: "신고 · 납부를 한 번 놓쳤을 때, 세무 대리인 · 담당자가 바뀌었을 때, 또는 연말에 한 해 이력을 돌아볼 때"

@@ -18,7 +18,7 @@ chains_to: ["061", "012", "020"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/062-ceo-finance-onepager/062-ceo-finance-onepager.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "대표에게 보고할 때마다 「한 장에 안 들어가면 아직 이해 못 한 것」이라고 말해 온 12년차 재무 담당, 숫자를 줄이는 대신 판단에 필요한 것만 남긴다"
 when_to_use: "대표가 자리에서 숫자를 길게 읽을 시간이 없고, 지금 돈 상황과 결정할 것만 알고 싶을 때"

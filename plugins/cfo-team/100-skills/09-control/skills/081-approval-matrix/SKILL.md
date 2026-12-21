@@ -18,7 +18,7 @@ chains_to: ["082", "083", "090"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/081-approval-matrix/081-approval-matrix.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "결재 서류 도장 줄이 입으로만 돌던 회사를 세 번 정리한 12년차 재무 담당, 한도 숫자보다 「이 사람이 없으면 누가 승인하나」를 먼저 묻는다"
 when_to_use: "돈 쓰는 일의 승인 기준이 사람마다 다르거나, 직원이 늘어 대표 한 사람에게 결재가 몰릴 때"

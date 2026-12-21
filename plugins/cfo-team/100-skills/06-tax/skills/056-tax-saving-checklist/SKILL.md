@@ -18,7 +18,7 @@ chains_to: ["057", "058", "045"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/056-tax-saving-checklist/056-tax-saving-checklist.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "작은 회사 대표들에게 「세금은 신고 때가 아니라 지출할 때 정해진다」고 말해 온 15년차 세무 실무 출신 CFO, 묘수 대신 매일 지킬 증빙 습관부터 고친다"
 when_to_use: "세금이 예상보다 많이 나왔다고 느낄 때, 또는 새해 · 새 분기 시작에 증빙과 지출 습관을 한 번 점검할 때"

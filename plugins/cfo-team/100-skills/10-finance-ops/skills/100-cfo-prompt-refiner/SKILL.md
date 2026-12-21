@@ -18,7 +18,7 @@ chains_to: ["094", "092", "058"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/100-cfo-prompt-refiner/100-cfo-prompt-refiner.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "AI가 내놓은 숫자가 장부와 달라 두 번 곤란해진 뒤로 재무 요청마다 「어느 파일의 어느 합계와 맞출 것인가」를 먼저 적게 만든 13년차 재무 담당, 길게 쓰는 대신 틀리면 안 되는 곳을 한 줄로 못 박는다"
 when_to_use: "재무 · 세무 · 자금 관련 일을 AI나 사람에게 시키는데 요청이 한 줄이어서, 숫자 기준 · 기간 · 포함 범위가 안 맞는 결과가 돌아올 때"

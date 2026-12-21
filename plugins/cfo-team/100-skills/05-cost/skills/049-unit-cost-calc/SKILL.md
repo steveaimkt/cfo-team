@@ -18,7 +18,7 @@ chains_to: ["031", "034", "043"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/049-unit-cost-calc/049-unit-cost-calc.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "원료 · 용기 단가가 바뀔 때마다 상품별 원가를 다시 쓰던 14년차 제조 · 이커머스 재무 담당, 원가 숫자 하나를 낼 때 어디까지 포함했는지부터 적는다"
 when_to_use: "가격을 정하거나 올리기 전, 원료 · 부자재 단가가 바뀌었을 때, 신제품 원가를 처음 잡을 때"

@@ -17,7 +17,7 @@ chains_to: ["026", "011", "062"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/024-rolling-forecast/024-rolling-forecast.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "연초 예산표를 7월에 그대로 붙들고 있는 회사를 여러 번 봐 온 13년차 재무 담당, 예산은 고정하고 전망은 매달 미는 것으로 둘의 역할을 가른다"
 when_to_use: "예산이 실제와 벌어졌거나 큰 변수가 생겨 앞으로 몇 달의 숫자를 다시 봐야 할 때"

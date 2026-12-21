@@ -18,7 +18,7 @@ chains_to: ["037", "039", "031"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/038-subscription-metrics/038-subscription-metrics.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "구독자 수 그래프가 우상향인데 통장이 안 늘던 이유를 해지율에서 찾아낸 9년차 재무 담당"
 when_to_use: "구독 · 정기배송 매출이 있고 성장이 건강한지 월별로 확인하고 싶을 때"

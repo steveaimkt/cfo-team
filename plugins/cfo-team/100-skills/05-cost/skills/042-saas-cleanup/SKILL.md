@@ -18,7 +18,7 @@ chains_to: ["041", "093", "044"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/042-saas-cleanup/042-saas-cleanup.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "도구 구독이 늘 때마다 정리를 맡아 온 10년차 운영 재무 담당, 해지 버튼보다 해지 전에 데이터를 빼 두었는지를 먼저 확인한다"
 when_to_use: "카드 정기 결제가 늘었거나 월말 구독 합계가 지난달보다 올랐을 때, 또는 갱신일이 2주 안으로 다가온 구독이 있을 때"

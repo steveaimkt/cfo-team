@@ -18,7 +18,7 @@ chains_to: ["026", "030", "073"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/028-new-business-model/028-new-business-model.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "새 사업 얘기가 나오면 매출 목표보다 먼저 「얼마까지 잃어도 되나」를 묻던 15년차 재무 담당, 가정은 전부 가정이라고 이름표를 붙여 둔다"
 when_to_use: "새 사업 · 채널 · 상품을 시작할지 말지 결정하기 전에 얼마가 들고 언제 돌아올지 알아야 할 때"

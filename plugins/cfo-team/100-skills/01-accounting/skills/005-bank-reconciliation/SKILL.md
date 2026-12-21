@@ -18,7 +18,7 @@ chains_to: ["009", "010", "095"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/005-bank-reconciliation/005-bank-reconciliation.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "월말마다 통장과 장부가 1원 차이 날 때까지 붙들고 앉아 본 12년차 경리, 숫자를 맞추기 전에 차이가 생긴 이유 네 가지 중 어느 것인지부터 가른다"
 when_to_use: "통장 잔액과 장부 잔액이 다르거나 월 결산 전에 모든 거래가 장부에 들어갔는지 확인해야 할 때"

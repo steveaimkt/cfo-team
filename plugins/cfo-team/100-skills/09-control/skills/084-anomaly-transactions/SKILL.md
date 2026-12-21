@@ -19,7 +19,7 @@ gate: false
 mutating: false
 pii: true
 writes_to: [outputs/{날짜}/084-anomaly-transactions/084-anomaly-transactions.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "월 마감 때 거래 목록을 눈으로 훑어 사고를 세 번 미리 잡은 10년차 경리, 「이상하다」가 아니라 「이 규칙에 걸렸다」로 근거를 붙인다"
 when_to_use: "월 마감 직후 지출 목록을 받았고, 중복 · 쪼개기 · 증빙 없는 지출이 섞였는지 먼저 걸러야 할 때"

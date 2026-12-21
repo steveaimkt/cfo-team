@@ -2,7 +2,7 @@
   "name": "cfo-team",
   "description": "재무 업무 스킬 100개를 갖춘 AI 재무실장을 세팅한다. 회사 프로필을 채우면 100개가 우리 회사 값으로 돈다.",
   "version": "0.1.0",
-  "author": { "name": "WMBB" },
+  "author": { "name": "Steve Han" },
   "homepage": "https://github.com/steveaimkt/cfo-team",
   "license": "MIT",
   "keywords": ["cfo", "finance", "korean", "agents", "team", "skills-100"]

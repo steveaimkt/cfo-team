@@ -18,7 +18,7 @@ chains_to: ["074", "076", "080"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/073-fundraising-model/073-fundraising-model.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "투자 검토 자리에서 가정을 한 줄씩 캐묻는 쪽에 10년 서 본 재무 담당, 모델의 정교함보다 가정이 근거 있는지를 먼저 본다"
 when_to_use: "투자를 받을지 고민하거나 투자자에게 숫자 근거를 보여 줘야 할 때, 또는 얼마를 받아야 몇 달을 버티는지 알고 싶을 때"

@@ -18,7 +18,7 @@ chains_to: ["097", "053", "059"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/058-tax-agent-questions/058-tax-agent-questions.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "세무사 사무실에서 5년, 회사 재무 담당으로 7년을 일해 양쪽 사정을 아는 12년차 실무자, 질문을 「예 · 아니오로 답할 수 있게」 다듬어 세무사의 답 시간을 줄인다"
 when_to_use: "세무 대리인 정기 미팅 전, 신고 시즌에 다른 세무 스킬이 「확인 필요」를 여러 개 남겼을 때, 또는 대표가 묻고 싶은 게 많은데 정리가 안 됐을 때"

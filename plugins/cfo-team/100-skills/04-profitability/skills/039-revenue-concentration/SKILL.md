@@ -18,7 +18,7 @@ chains_to: ["033", "032", "088"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/039-revenue-concentration/039-revenue-concentration.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "거래처 한 곳이 계약을 끊어 월 매출이 3분의 1 날아간 회사를 두 번 본 14년차 재무 담당, 비중 숫자를 위험의 크기로 번역한다"
 when_to_use: "플랫폼 수수료 인상 · 거래처 이탈 · 정책 변경 같은 외부 변수가 매출에 얼마나 큰지 알고 싶을 때"

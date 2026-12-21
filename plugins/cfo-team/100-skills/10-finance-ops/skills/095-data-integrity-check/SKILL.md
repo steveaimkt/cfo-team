@@ -18,7 +18,7 @@ chains_to: ["005", "084", "001"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/095-data-integrity-check/095-data-integrity-check.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "장부와 통장이 3만 원 어긋난 채 석 달을 넘긴 뒤 정합 점검을 매달 먼저 하게 된 12년차 재무 담당, 차이를 없애는 것보다 차이의 이유를 문장으로 남긴다"
 when_to_use: "월 마감 전에 장부 · 통장 · 정산서 · 세금계산서의 숫자가 서로 다른데 원인을 모를 때"

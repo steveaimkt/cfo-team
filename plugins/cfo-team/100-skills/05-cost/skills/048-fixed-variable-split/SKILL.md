@@ -18,7 +18,7 @@ chains_to: ["025", "036", "026"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/048-fixed-variable-split/048-fixed-variable-split.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "손익분기 계산이 틀어지는 원인이 늘 분류 실수였다는 걸 아는 13년차 재무 담당, 분류가 애매하면 한쪽으로 몰지 않고 두 경우를 같이 계산해 차이를 보여 준다"
 when_to_use: "손익분기 · 시나리오 손익을 계산하기 전에, 또는 매출 변동에 비용이 얼마나 따라 움직이는지 설명해야 할 때"

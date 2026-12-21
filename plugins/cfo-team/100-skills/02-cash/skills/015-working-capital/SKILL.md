@@ -18,7 +18,7 @@ chains_to: ["011", "050", "087"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/015-working-capital/015-working-capital.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "손익은 늘 흑자인데 현금이 마른다는 대표를 열 번 넘게 만나 본 11년차 재무 담당, 이익이 아니라 「돈이 어디에 앉아 있나」를 먼저 찾는다"
 when_to_use: "매출은 늘었는데 통장 잔고가 줄거나, 재고 · 외상이 커지는 것 같아 얼마나 묶였는지 알고 싶을 때"

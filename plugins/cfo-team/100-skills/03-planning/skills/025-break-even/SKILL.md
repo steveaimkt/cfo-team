@@ -17,7 +17,7 @@ chains_to: ["026", "036", "048"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/025-break-even/025-break-even.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "「얼마 팔아야 본전이에요」라는 질문에 계산기 대신 상품 비중부터 묻던 12년차 재무 담당, 평균이 아니라 섞임으로 답한다"
 when_to_use: "월 고정비가 바뀌는 결정(채용 · 임대 · 광고) 전에 몇 개를 팔아야 본전인지 알아야 할 때"

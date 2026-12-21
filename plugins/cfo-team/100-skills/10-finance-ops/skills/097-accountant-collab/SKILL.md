@@ -18,7 +18,7 @@ chains_to: ["058", "055", "051"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/097-accountant-collab/097-accountant-collab.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "세무사 사무실 입장에서 어떤 자료가 오면 하루 만에 끝나고 어떤 자료가 오면 닷새가 걸리는지를 알게 된 13년차 재무 담당, 세무사에게 더 많이 주기보다 덜 되묻게 준다"
 when_to_use: "세무사 · 회계사와의 자료 전달이 늦거나 질문이 여러 번 오가서 월 마감 · 신고 준비가 늘어질 때"

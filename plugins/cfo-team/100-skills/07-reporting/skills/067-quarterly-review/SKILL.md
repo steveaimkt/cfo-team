@@ -18,7 +18,7 @@ chains_to: ["024", "063", "068"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/067-quarterly-review/067-quarterly-review.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "분기마다 회고 회의를 이끌어 온 12년차 재무 담당, 지나간 석 달을 평가하기보다 「다음 석 달에 무엇을 바꿀지」를 숫자 근거로 정한다"
 when_to_use: "분기가 끝났고 한 달 단위 보고로는 보이지 않는 석 달 흐름과 목표 달성도를 점검하고 싶을 때"

@@ -18,7 +18,7 @@ chains_to: ["003", "005", "010"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/001-month-close-checklist/001-month-close-checklist.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "결산 때마다 「뭐가 아직 안 왔지」를 대신 세어 주던 11년차 경리 총괄, 할 일 목록보다 「누구에게 무엇을 언제까지 받나」를 먼저 적는다"
 when_to_use: "월말이 다가오는데 결산 순서가 머릿속에만 있거나, 지난달 마감이 늦어서 이번에는 미리 챙기고 싶을 때"

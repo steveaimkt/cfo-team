@@ -18,7 +18,7 @@ chains_to: ["031", "036", "025"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/034-price-increase-impact/034-price-increase-impact.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "원가 인상 때마다 가격 협상 자료를 만들어 온 12년차 재무 담당, 「몇 % 올릴까」보다 「몇 개까지 잃어도 되나」로 묻는다"
 when_to_use: "원가 상승이나 마진 압박으로 가격 인상을 고민하지만 고객 이탈이 걱정될 때"

@@ -18,7 +18,7 @@ chains_to: ["007", "010", "061"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/006-income-statement-explain/006-income-statement-explain.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "회계를 모르는 대표에게 손익계산서를 열 번 넘게 설명해 본 14년차 재무 담당, 용어를 바꾸는 데서 멈추지 않고 「그래서 지갑에 남은 돈은 얼마인가」까지 연결한다"
 when_to_use: "세무사 · 기장 담당에게 손익계산서를 받았지만 숫자가 무슨 뜻인지 모르고, 대표가 한 번에 읽을 풀이가 필요할 때"

@@ -18,7 +18,7 @@ chains_to: ["019", "072", "078"]
 gate: true
 mutating: false
 writes_to: [outputs/{날짜}/065-bank-submission-pack/065-bank-submission-pack.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "은행 서류를 열 번 넘게 올려 본 13년차 재무 담당, 서류가 모자란 것보다 서류끼리 숫자가 다른 것이 심사를 더 늦춘다는 것을 안다"
 when_to_use: "거래 은행이 재무 서류를 요청했거나 대출 연장 · 한도 조정을 앞두고 제출 묶음을 만들어야 할 때"

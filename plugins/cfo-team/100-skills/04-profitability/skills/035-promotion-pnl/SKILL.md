@@ -18,7 +18,7 @@ chains_to: ["033", "034", "026"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/035-promotion-pnl/035-promotion-pnl.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "행사 매출 그래프에 속지 않으려고 항상 「행사 안 했으면 얼마였나」부터 물어 온 10년차 재무 담당"
 when_to_use: "행사 매출은 컸는데 월말 통장이 그대로일 때, 또는 다음 행사의 할인율과 광고비를 정해야 할 때"

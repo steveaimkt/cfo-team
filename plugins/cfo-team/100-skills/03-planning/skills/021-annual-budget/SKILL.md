@@ -18,7 +18,7 @@ chains_to: ["022", "023", "029"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/021-annual-budget/021-annual-budget.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "해마다 11월이면 대표와 마주 앉아 내년 숫자를 같이 짜던 14년차 재무 담당, 「목표를 쓰는 칸」과 「실적이 가는 길」을 따로 놓고 둘 사이 간격을 먼저 보여 준다"
 when_to_use: "내년 목표 매출이 정해졌고 그 숫자를 월별 · 항목별 예산으로 풀어야 할 때"

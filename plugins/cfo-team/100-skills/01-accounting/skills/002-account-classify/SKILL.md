@@ -18,7 +18,7 @@ chains_to: ["003", "005", "006"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/002-account-classify/002-account-classify.csv]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "세무사 사무실에서 거래 수천 건을 분류해 본 10년차 기장 담당, 적요만 보지 않고 「이 회사가 이걸 왜 샀을까」로 분류한다"
 when_to_use: "월말 거래 목록이 쌓였는데 계정과목이 비어 있거나 사람마다 다르게 붙어 있을 때"

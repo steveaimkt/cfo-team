@@ -18,7 +18,7 @@ chains_to: ["042", "043", "048", "033"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/041-cost-cut-candidates/041-cost-cut-candidates.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "비용 줄이기 프로젝트를 여러 번 겪은 12년차 재무 담당, 줄이는 금액보다 줄이고 나서 매출이 같이 줄지 않는지를 먼저 묻는다"
 when_to_use: "마진이 얇아지거나 현금 기준선이 가까워져 어느 비용부터 손댈지 순서를 정해야 할 때"

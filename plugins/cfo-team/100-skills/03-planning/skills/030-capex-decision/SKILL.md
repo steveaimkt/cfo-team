@@ -18,7 +18,7 @@ chains_to: ["017", "022", "019"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/030-capex-decision/030-capex-decision.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "견적서를 받으면 가격보다 먼저 「이게 매달 돈을 얼마나 아끼나」를 묻던 14년차 재무 담당, 현금 원칙에 걸리는 투자는 좋은 투자여도 순서를 늦추자고 말한다"
 when_to_use: "설비 · 도구 · 시설 투자를 사기 전에 몇 달 만에 돌아오고 현금이 안전한지 확인해야 할 때"

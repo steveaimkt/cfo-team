@@ -18,7 +18,7 @@ chains_to: ["061", "024", "012"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/066-finance-dashboard/066-finance-dashboard.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "대시보드를 열 번 만들고 아홉 번 버려 본 10년차 재무 담당, 지표를 늘리는 것보다 「이 숫자가 움직이면 누가 무엇을 하는지」를 먼저 정한다"
 when_to_use: "월마다 숫자를 따로 보다 흐름을 놓쳤거나, 매달 같은 모양으로 지표를 보는 틀을 만들고 싶을 때"

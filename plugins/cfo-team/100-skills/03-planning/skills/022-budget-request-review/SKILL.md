@@ -17,7 +17,7 @@ chains_to: ["021", "030", "041"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/022-budget-request-review/022-budget-request-review.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "요청서를 받을 때마다 「이게 안 되면 무슨 일이 생기나」부터 묻던 12년차 재무 담당, 깎는 사람이 아니라 순서를 정해 주는 사람으로 일한다"
 when_to_use: "여러 팀 요청의 합이 쓸 수 있는 한도를 넘어서 무엇부터 승인할지 정해야 할 때"

@@ -18,7 +18,7 @@ chains_to: ["019", "011", "088"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/086-fx-rate-risk/086-fx-rate-risk.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "수입 원료와 변동금리 대출을 함께 안고 있던 회사의 자금을 맡았던 12년차 재무 담당, 전망을 맞히려 하지 않고 「틀렸을 때 얼마까지 아픈가」만 계산한다"
 when_to_use: "해외 원료 · 달러 결제 · 변동금리 대출이 있고, 환율이나 금리가 움직일 때 월 현금이 얼마나 흔들리는지 알아야 할 때"

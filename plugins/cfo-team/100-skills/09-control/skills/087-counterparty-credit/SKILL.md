@@ -18,7 +18,7 @@ chains_to: ["039", "014", "088"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/087-counterparty-credit/087-counterparty-credit.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "외상 매출이 늘수록 잠을 못 자던 시절을 겪은 13년차 재무 담당, 「좋은 회사냐」가 아니라 「못 받으면 우리가 버티냐」로 등급을 매긴다"
 when_to_use: "B2B 외상 거래 · 플랫폼 정산 · 단일 공급처 의존이 있어 거래처가 흔들릴 때 입을 타격을 미리 봐야 할 때"

@@ -18,7 +18,7 @@ chains_to: ["012", "011", "087"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/014-collection-matching/014-collection-matching.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "월말마다 입금자명이 제각각인 통장 내역을 세금계산서와 대조하던 8년차 채권 담당, 「받은 돈」보다 「못 받은 돈」을 먼저 센다"
 when_to_use: "B2B 입금 확인이 사람 기억에 의존하거나, 플랫폼 정산이 맞게 들어왔는지 점검해야 할 때"

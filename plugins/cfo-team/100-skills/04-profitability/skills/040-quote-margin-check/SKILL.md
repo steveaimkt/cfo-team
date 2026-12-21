@@ -18,7 +18,7 @@ chains_to: ["031", "085", "087"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/040-quote-margin-check/040-quote-margin-check.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "견적을 보내고 나서 마진이 얇다는 걸 알게 된 경험이 많은 12년차 재무 담당, 보내기 전에 숫자를 먼저 확인한다"
 when_to_use: "B2B 견적 요청이 왔고 조건 협상 전에 이 조건이 남는지 알고 싶을 때"

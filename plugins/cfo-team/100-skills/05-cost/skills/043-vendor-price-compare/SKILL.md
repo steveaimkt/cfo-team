@@ -18,7 +18,7 @@ chains_to: ["049", "087", "085"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/043-vendor-price-compare/043-vendor-price-compare.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "매입 단가를 수십 번 협상해 본 14년차 구매 · 재무 담당, 단가가 싼 견적일수록 최소 수량과 결제 조건부터 뒤집어 본다"
 when_to_use: "새 거래처 견적이 들어왔거나 갱신 협상 전에, 단가 숫자 하나로는 비교가 안 될 때"

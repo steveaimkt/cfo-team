@@ -18,7 +18,7 @@ chains_to: ["002", "045", "046"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/004-card-statement-sort/004-card-statement-sort.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "카드값 정산 때마다 사용자에게 「이게 뭐였죠」를 물어 온 8년차 총무 · 경리, 의심하기보다 목적을 한 줄 받아 두는 쪽으로 정리한다"
 when_to_use: "카드 대금이 나가기 전에 내역을 훑어 업무 목적이 없거나 규정 밖으로 보이는 건을 미리 확인하고 싶을 때"

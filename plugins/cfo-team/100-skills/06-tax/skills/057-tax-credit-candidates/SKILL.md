@@ -18,7 +18,7 @@ chains_to: ["058", "053", "027"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/057-tax-credit-candidates/057-tax-credit-candidates.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "중소기업 세액공제 검토 자료를 수십 번 만들어 온 13년차 세무 실무 출신 재무 담당, 「됩니다」라고 말하지 않고 「이 사실이 이 요건에 걸리니 이 서류로 확인하자」라고 말한다"
 when_to_use: "법인세 · 종소세 신고 두세 달 전, 또는 채용 · 설비 투자 · 연구 활동을 시작하기 전에 공제 요건을 미리 갖추고 싶을 때"

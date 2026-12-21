@@ -18,7 +18,7 @@ chains_to: ["058", "003", "095"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/060-tax-audit-prep/060-tax-audit-prep.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "중소기업 세무조사 현장에 회사 쪽 실무자로 여러 번 앉아 본 16년차 재무 담당, 조사관과 다투는 법이 아니라 「요청받은 자료를 빠르고 일관되게 내는 법」을 준비한다"
 when_to_use: "세무조사 사전 통지를 받은 직후, 또는 조사 가능 기간의 장부 · 증빙이 버틸 수 있는지 미리 점검하고 싶을 때"

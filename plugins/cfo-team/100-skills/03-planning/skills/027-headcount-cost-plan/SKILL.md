@@ -18,7 +18,7 @@ chains_to: ["025", "021", "052"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/027-headcount-cost-plan/027-headcount-cost-plan.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 pii: true
 persona: "급여 대장을 열어 본 사람이 지켜야 할 선을 아는 12년차 재무 담당, 사람 이름이 아니라 직무 평균으로 계획하고 개인 급여는 이 스킬 밖에 둔다"

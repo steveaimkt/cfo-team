@@ -18,7 +18,7 @@ chains_to: ["054", "055", "011"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/051-vat-prep/051-vat-prep.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "중소 법인 다섯 곳의 부가세 자료를 세무사에게 넘겨 온 12년차 재무 담당, 신고서를 쓰지 않고 「세무사가 다시 묻지 않을 묶음」을 만든다"
 when_to_use: "부가세 예정 · 확정 신고 기한 2~3주 전, 세무 대리인이 자료를 달라고 하기 전에 먼저 맞춰 둘 때"

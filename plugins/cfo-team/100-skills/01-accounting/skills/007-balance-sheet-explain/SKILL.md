@@ -18,7 +18,7 @@ chains_to: ["006", "011", "063"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/007-balance-sheet-explain/007-balance-sheet-explain.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "은행 대출 심사 자료를 같이 준비하며 재무상태표를 반복해서 설명해 온 13년차 재무 담당, 「좋다 나쁘다」보다 「이 칸이 늘면 무엇이 불편해지나」로 읽는다"
 when_to_use: "재무상태표를 받았는데 현금 · 외상 · 재고 · 빚이 어떻게 균형을 이루는지 대표가 읽어야 하거나, 은행 · 투자자에게 설명하기 전일 때"

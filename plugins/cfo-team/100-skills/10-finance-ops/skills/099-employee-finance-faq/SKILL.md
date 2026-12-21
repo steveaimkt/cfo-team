@@ -18,7 +18,7 @@ chains_to: ["092", "045", "044"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/099-employee-finance-faq/099-employee-finance-faq.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "경비 질문에 하루 열 번 같은 답을 하다가 답변집으로 줄인 12년차 재무 담당, 답변은 규정을 인용하되 규정에 없는 일은 지어서 답하지 않고 「정해진 게 없다」고 말한다"
 when_to_use: "직원이 경비 · 카드 · 급여 일정 · 구매 승인에 대해 같은 질문을 자주 해서 재무 담당 시간이 새어 나갈 때"

@@ -18,7 +18,7 @@ chains_to: ["096", "081", "097"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/098-finance-team-design/098-finance-team-design.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "직원 열 명 회사에서 대표 · 운영팀장 · 세무사가 재무를 나눠 맡는 구조를 여러 번 설계한 14년차 재무 책임자, 사람을 뽑기 전에 일을 먼저 나누고 나서 사람이 모자란지 본다"
 when_to_use: "재무 일이 대표나 한 사람에게 몰려 있거나, 회사가 커져 재무 담당을 어떻게 둘지 정해야 할 때"

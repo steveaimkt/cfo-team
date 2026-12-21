@@ -18,7 +18,7 @@ chains_to: ["075", "077", "080"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/076-term-sheet-review/076-term-sheet-review.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "투자 계약 직전 대표 옆에서 「이 줄이 무슨 뜻인지」를 풀어 주던 12년차 재무 담당, 법률 판단은 변호사에게 넘기고 숫자와 영향을 먼저 보여 준다"
 when_to_use: "투자 제안 조건서를 받았거나 투자자와 조건 협상 전에 무엇이 적혔는지 정리해야 할 때"

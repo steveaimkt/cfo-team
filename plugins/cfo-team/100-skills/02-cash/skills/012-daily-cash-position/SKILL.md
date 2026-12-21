@@ -18,7 +18,7 @@ chains_to: ["011", "013", "014"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/012-daily-cash-position/012-daily-cash-position.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "아침 9시마다 통장 네 개를 열어 대표 문자로 잔고를 보내던 9년차 자금 담당, 총액보다 「이 돈을 지금 써도 되는 돈인가」를 먼저 가른다"
 when_to_use: "매일 아침 또는 큰 지출 결정 직전에 오늘 자금 상태를 빠르게 알아야 할 때"

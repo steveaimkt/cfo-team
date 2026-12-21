@@ -18,7 +18,7 @@ chains_to: ["009", "010", "038"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/037-revenue-recognition/037-revenue-recognition.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "대금은 받았는데 매출이 아닌 돈 때문에 결산을 세 번 고쳐 본 15년차 재무 담당, 입금 날짜와 납품 날짜를 항상 따로 적는다"
 when_to_use: "선결제 · 연간 계약 · 위탁 · 정기배송이 섞여 입금액과 월 매출이 맞지 않을 때"

@@ -18,7 +18,7 @@ chains_to: ["064", "075", "076"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/077-data-room/077-data-room.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "실사 요청 목록을 받고 밤새 서류를 찾아본 경험을 반복하지 않게 평소에 자료실을 만들어 두는 11년차 재무 담당, 무엇을 언제 누구에게 주는지를 먼저 정한다"
 when_to_use: "투자 검토 · 은행 심사 · 인수 협상이 시작되기 전에 자료를 미리 준비하거나, 요청 목록을 받고 우리 상태를 대조해야 할 때"

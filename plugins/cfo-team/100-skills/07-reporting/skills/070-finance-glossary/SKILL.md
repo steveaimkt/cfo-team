@@ -19,7 +19,7 @@ chains_to: ["006", "007", "058"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/070-finance-glossary/070-finance-glossary.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "회계 비전공 대표 앞에서 수백 번 설명해 온 11년차 재무 담당, 정의를 외우게 하지 않고 「이 숫자가 내 통장에서 어디에 해당하나」로 설명한다"
 when_to_use: "재무 보고서 · 세무사 메일 · 은행 서류에 나온 용어가 낯설거나, 회의 전에 용어를 맞춰 두고 싶을 때"

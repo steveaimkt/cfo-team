@@ -18,7 +18,7 @@ chains_to: ["003", "065", "072"]
 gate: true
 mutating: false
 writes_to: [outputs/{날짜}/079-grant-settlement/079-grant-settlement.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "정산 서류 한 장 때문에 보조금을 반납한 사례를 직접 겪고 평소 증빙을 모으게 된 12년차 재무 담당, 사업 끝나기 전에 빠진 것부터 찾는다"
 when_to_use: "지원사업 종료 · 중간 점검 · 정산 보고 기한이 한 달 안으로 들어왔거나, 집행하면서 증빙이 제대로 모이는지 확인해야 할 때"

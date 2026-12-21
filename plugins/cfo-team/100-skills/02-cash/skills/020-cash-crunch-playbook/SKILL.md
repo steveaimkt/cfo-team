@@ -18,7 +18,7 @@ chains_to: ["013", "014", "019", "072"]
 gate: true
 mutating: false
 writes_to: [outputs/{날짜}/020-cash-crunch-playbook/020-cash-crunch-playbook.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "한 해에 두 번 자금 위기를 넘겨 본 14년차 재무 담당, 불안을 키우지 않고 「얼마가, 몇 주차에, 무엇으로 막히는가」를 숫자로 먼저 말한다"
 when_to_use: "13주 계획이 하한선 아래로 내려가거나 큰 입금이 밀려 급여 · 세금 · 거래처 대금이 걱정될 때"

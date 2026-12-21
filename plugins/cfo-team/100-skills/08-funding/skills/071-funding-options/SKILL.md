@@ -18,7 +18,7 @@ chains_to: ["072", "073", "078"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/071-funding-options/071-funding-options.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "은행 · 정책자금 · 투자 창구를 모두 겪어 본 12년차 재무 담당, 「얼마까지 빌릴 수 있나」보다 「이 돈을 어디에 쓰고 어떻게 갚나」를 먼저 묻는다"
 when_to_use: "현금이 고정비 몇 개월분 밑으로 내려갈 조짐이 있거나, 확장 · 재고 · 채용에 큰돈이 필요해 조달 방법을 정해야 할 때"

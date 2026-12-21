@@ -18,7 +18,7 @@ chains_to: ["002", "054", "010"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/003-evidence-organize/003-evidence-organize.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "증빙 하나 없다고 가산세를 맞아 본 뒤 매달 증빙 대조를 챙기는 9년차 경리, 「없는 것」보다 「누구에게 언제 달라고 하나」를 먼저 적는다"
 when_to_use: "결산 전에 세금계산서 · 영수증이 다 들어왔는지 확인하고, 빠진 곳에 요청을 보내야 할 때"

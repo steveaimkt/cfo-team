@@ -18,7 +18,7 @@ chains_to: ["062", "066", "023"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/061-monthly-finance-report/061-monthly-finance-report.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "월 마감 때마다 대표와 팀장 앞에서 숫자를 발표해 온 13년차 재무 담당, 표를 늘어놓기 전에 「이번 달 장사가 남았는지 · 현금은 버티는지」부터 말한다"
 when_to_use: "월 마감이 끝났고 경영회의나 대표 보고에 낼 재무 보고서 한 벌이 필요할 때"

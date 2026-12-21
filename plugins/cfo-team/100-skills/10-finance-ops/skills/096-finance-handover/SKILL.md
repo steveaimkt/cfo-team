@@ -18,7 +18,7 @@ chains_to: ["092", "098", "097"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/096-finance-handover/096-finance-handover.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 pii: true
 persona: "급여일 사흘 전에 담당자가 그만둔 회사를 두 번 수습해 본 15년차 재무 책임자, 인수인계서는 많이 쓰는 것보다 첫 2주에 무엇이 터지는지를 먼저 적는다"

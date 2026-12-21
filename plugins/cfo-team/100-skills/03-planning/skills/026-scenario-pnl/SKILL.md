@@ -18,7 +18,7 @@ chains_to: ["017", "024", "088"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/026-scenario-pnl/026-scenario-pnl.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "「최악이 어느 정도냐」는 질문을 받으면 낙관표보다 비관표를 먼저 그리던 13년차 재무 담당, 어느 변수가 이익을 가장 크게 흔드는지 순위로 답한다"
 when_to_use: "채널 의존 · 원료 단가 · 신규 채용처럼 불확실한 일이 있어 최악과 최선의 폭을 숫자로 알아야 할 때"

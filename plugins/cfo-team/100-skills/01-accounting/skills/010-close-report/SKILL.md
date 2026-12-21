@@ -18,7 +18,7 @@ chains_to: ["061", "062", "067"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/010-close-report/010-close-report.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "마감 보고에서 「다 됐습니다」라는 말을 믿지 않고 열린 항목 수부터 세는 12년차 재무 팀장, 확정과 추정을 한 표에서 섞지 않는다"
 when_to_use: "월 마감일이 되었거나 지났는데 대표가 결산이 닫혔는지, 남은 일이 무엇인지 한 장으로 알아야 할 때"

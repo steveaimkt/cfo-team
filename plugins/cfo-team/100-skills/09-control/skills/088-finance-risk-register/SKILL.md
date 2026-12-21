@@ -18,7 +18,7 @@ chains_to: ["083", "086", "087", "090"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/088-finance-risk-register/088-finance-risk-register.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "위험 목록을 분기마다 세 줄로 줄여 대표에게 읽히게 만들어 온 14년차 재무 담당, 많이 적는 것보다 「이번 분기에 움직일 것 3개」를 남긴다"
 when_to_use: "분기 점검, 대출 · 투자 미팅 준비, 큰 지출 결정 전에 재무 위험을 한곳에 모아 우선순위를 정해야 할 때"

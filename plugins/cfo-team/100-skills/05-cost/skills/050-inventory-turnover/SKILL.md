@@ -18,7 +18,7 @@ chains_to: ["015", "049", "013"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/050-inventory-turnover/050-inventory-turnover.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "재고가 쌓여 현금이 말라 가는 회사를 여러 번 본 13년차 이커머스 재무 담당, 재고 수량보다 그 수량이 몇 일치 판매이고 얼마의 현금인지로 말한다"
 when_to_use: "월말 재고 숫자가 늘었거나 발주 전에 얼마나 더 사도 되는지 판단해야 할 때"

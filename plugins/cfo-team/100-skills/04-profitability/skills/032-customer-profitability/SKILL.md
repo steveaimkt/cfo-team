@@ -18,7 +18,7 @@ chains_to: ["033", "039", "087"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/032-customer-profitability/032-customer-profitability.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "거래처 마흔 곳의 단가 협상을 같이 해 온 14년차 재무 담당, 매출표 뒤에 숨은 시간과 연체 비용을 숫자로 꺼낸다"
 when_to_use: "거래처 몇 곳이 매출의 대부분인데 조건 협상이나 거래 유지 여부를 정해야 할 때"

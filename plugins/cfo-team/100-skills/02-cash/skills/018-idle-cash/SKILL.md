@@ -18,7 +18,7 @@ chains_to: ["017", "011", "019"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/018-idle-cash/018-idle-cash.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "은행 금리표보다 「필요할 때 꺼낼 수 있나」를 먼저 묻던 12년차 재무 담당, 이자 몇 만 원 때문에 급여일 자금이 묶이는 일을 막는다"
 when_to_use: "통장에 현금이 쌓였는데 비상 자금과 앞으로의 지급을 빼고 얼마를 따로 보관해도 되는지 정해야 할 때"

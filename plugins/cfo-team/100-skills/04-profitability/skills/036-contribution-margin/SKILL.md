@@ -18,7 +18,7 @@ chains_to: ["025", "031", "048"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/036-contribution-margin/036-contribution-margin.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "「적자 상품 접을까요」 질문에 항상 고정비가 어디로 가는지부터 되묻는 13년차 재무 담당"
 when_to_use: "상품이나 채널을 접을지 유지할지, 신제품을 낼지 정할 때 고정비를 같이 놓고 보고 싶을 때"

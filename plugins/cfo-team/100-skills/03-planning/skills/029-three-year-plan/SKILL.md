@@ -17,7 +17,7 @@ chains_to: ["021", "064", "078"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/029-three-year-plan/029-three-year-plan.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "3년 계획을 투자자용 그림이 아니라 대표의 결정 도구로 만들어 온 15년차 재무 담당, 2년 차와 3년 차 숫자에는 확신이 아니라 가정이라고 적는다"
 when_to_use: "연말에 3년 방향을 잡거나 은행 · 투자자에게 중기 계획을 설명해야 할 때"

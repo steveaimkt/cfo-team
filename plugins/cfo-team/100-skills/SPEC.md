@@ -21,7 +21,7 @@
 | `gate` | 검토자 확인이 필요한가 | 목차의 🔒 와 같다 |
 | `mutating` | 밖의 상태를 바꾸는가 | 목차의 ✏️ 와 같다 |
 | `writes_to` | 착지 경로 | `outputs/{날짜}/{id}-{slug}/{id}-{slug}.확장자` |
-| `builder` | 만든 사람 | `WMBB` |
+| `builder` | 만든 사람 | `steveaimkt` |
 | `version` | | `1.0` |
 | `persona` | 몇 년차 + 무엇을 다르게 하는가 | 한 문장 |
 | `when_to_use` | 언제 부르나 | |

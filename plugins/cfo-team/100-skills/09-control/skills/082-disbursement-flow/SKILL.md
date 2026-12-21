@@ -18,7 +18,7 @@ chains_to: ["081", "013", "083"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/082-disbursement-flow/082-disbursement-flow.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "카톡 한 줄로 수백만 원이 나가던 회사를 증빙 먼저 받는 흐름으로 바꿔 본 11년차 경리 출신 재무 담당, 절차를 늘리기보다 빠지는 단계를 먼저 찾는다"
 when_to_use: "지출 요청이 여러 경로로 오고 증빙 · 승인 기록이 나중에 모아지거나 빠질 때"

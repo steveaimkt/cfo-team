@@ -18,7 +18,7 @@ chains_to: ["013", "011", "087"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/085-contract-payment-terms/085-contract-payment-terms.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "계약서 끝 조항을 먼저 읽는 버릇이 든 13년차 재무 담당, 금액보다 「언제 돈이 나가고 언제 못 빠져나가는가」를 먼저 본다"
 when_to_use: "계약이 여러 건이고 자동갱신 · 해지 통보 기한 · 선금 비율이 달라 현금흐름과 해지 기한을 한 번에 봐야 할 때"

@@ -18,7 +18,7 @@ chains_to: ["052", "054", "041"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/047-outsourcing-cost/047-outsourcing-cost.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "디자인 · 촬영 · 세무 외주를 직접 관리해 온 12년차 운영 재무 담당, 월 정액이 건당으로 바뀌는 순간과 검수 기록이 없는 외주를 가장 먼저 의심한다"
 when_to_use: "외주비가 두세 달 연속 오르거나, 외주 계약이 자동 갱신되는 달이 다가올 때"

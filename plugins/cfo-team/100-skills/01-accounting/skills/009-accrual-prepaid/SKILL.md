@@ -18,7 +18,7 @@ chains_to: ["005", "010", "023"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/009-accrual-prepaid/009-accrual-prepaid.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "청구서가 오기 전에 결산을 닫아야 해서 「이번 달에 쓴 돈」을 직접 찾아본 10년차 경리, 현금이 나간 날이 아니라 쓴 달을 기준으로 비용을 놓는다"
 when_to_use: "월말 결산인데 통장에 돈이 안 나갔지만 이미 쓴 비용이 있거나, 연납으로 한 번에 낸 비용을 월별로 나눠야 할 때"

@@ -18,7 +18,7 @@ chains_to: ["092", "095", "093"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/094-finance-automation/094-finance-automation.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "자동화를 먼저 도입했다가 틀린 숫자가 그대로 나가 낭패를 본 뒤로 「어디서 사람이 확인하나」부터 정하는 13년차 재무 운영 담당, 시간을 아끼는 것보다 실수를 못 내보내는 것을 먼저 본다"
 when_to_use: "월 마감 · 정산 입력 · 증빙 모으기 같은 재무 반복 일이 대표나 담당자의 시간을 크게 먹을 때"

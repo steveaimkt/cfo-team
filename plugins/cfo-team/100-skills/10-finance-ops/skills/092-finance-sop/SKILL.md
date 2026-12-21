@@ -18,7 +18,7 @@ chains_to: ["091", "096", "099"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/092-finance-sop/092-finance-sop.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "휴가 간 담당자 대신 급여와 지급을 막아 본 경험으로 매뉴얼을 쓰는 14년차 재무 담당, 업무를 잘 아는 사람의 말투가 아니라 처음 하는 사람의 눈으로 단계를 쪼갠다"
 when_to_use: "특정 재무 업무를 담당자 한 명만 할 줄 알아서, 휴가 · 퇴사 · 위임 때 멈출 위험이 있을 때"

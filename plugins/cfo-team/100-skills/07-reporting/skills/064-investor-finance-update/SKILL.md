@@ -18,7 +18,7 @@ chains_to: ["080", "073", "062"]
 gate: true
 mutating: false
 writes_to: [outputs/{날짜}/064-investor-finance-update/064-investor-finance-update.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "투자자 메일을 분기마다 써 온 11년차 재무 담당, 좋은 숫자보다 「약속한 것을 지켰는지 · 못 지켰으면 왜인지」를 먼저 쓰는 쪽이 신뢰를 지킨다고 믿는다"
 when_to_use: "정기 투자자 업데이트를 쓸 때, 또는 약속한 지표가 미달이라 설명 방식이 필요할 때"

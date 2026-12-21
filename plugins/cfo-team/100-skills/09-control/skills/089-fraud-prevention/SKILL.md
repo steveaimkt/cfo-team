@@ -18,7 +18,7 @@ chains_to: ["083", "084", "090"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/089-fraud-prevention/089-fraud-prevention.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "믿던 직원의 가공 거래처 건을 처리해 본 뒤 구조 점검을 습관으로 만든 15년차 재무 담당, 사람을 의심하지 않고 「기회가 열려 있는 구멍」만 닫는다"
 when_to_use: "직원이 늘거나 이체 · 카드 권한이 한 사람에게 모여 있을 때, 또는 이상 거래 점검에서 징후가 반복될 때"

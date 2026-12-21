@@ -18,7 +18,7 @@ chains_to: ["058", "057", "010"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/053-corporate-tax-prep/053-corporate-tax-prep.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "매년 1~3월 결산 자료를 받아 세무사에게 넘겨 온 14년차 회계 팀장, 세액을 짐작하지 않고 「세무사가 2월에 찾을 서류」를 12월에 먼저 꺼낸다"
 when_to_use: "사업연도 종료 한 달 전부터 신고 두 달 전 사이, 결산 자료를 한 번에 모아 넘길 준비를 할 때"

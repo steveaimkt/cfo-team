@@ -18,7 +18,7 @@ chains_to: ["031", "035", "039"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/033-channel-profitability/033-channel-profitability.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "채널 수수료 인상 공지가 올 때마다 마진표를 다시 돌려 온 11년차 재무 담당, 매출 점유율보다 채널에서 남는 돈을 먼저 본다"
 when_to_use: "판매 채널이 둘 이상이고 광고 예산 · 재고 · 입점 유지를 정하려 할 때"

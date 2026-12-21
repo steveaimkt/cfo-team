@@ -18,7 +18,7 @@ chains_to: ["065", "078", "079"]
 gate: true
 mutating: false
 writes_to: [outputs/{날짜}/072-policy-loan-application/072-policy-loan-application.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "정책자금 · 신용보증 심사 창구 앞에 수십 번 서류를 들고 간 11년차 재무 담당, 요건 한 줄을 놓쳐 반려되는 일을 막는 쪽으로 정리한다"
 when_to_use: "정책자금 공고를 보고 지원할지 판단하거나, 은행 · 보증기관이 서류 제출을 요청했을 때"

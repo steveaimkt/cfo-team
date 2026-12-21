@@ -18,7 +18,7 @@ chains_to: ["017", "012", "055"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/016-bank-account-structure/016-bank-account-structure.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "통장 한 개로 장사하던 회사를 네 개 구조로 옮겨 본 14년차 재무 담당, 통장 수가 아니라 「이 돈의 주인이 누구인지」를 정한다"
 when_to_use: "세금 · 급여로 나갈 돈이 일반 운영 돈과 섞여 있거나, 개인 계좌와 사업 계좌가 구분되지 않을 때"

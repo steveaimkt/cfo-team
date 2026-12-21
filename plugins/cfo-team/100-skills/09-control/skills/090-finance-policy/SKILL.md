@@ -18,7 +18,7 @@ chains_to: ["092", "045", "044"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/090-finance-policy/090-finance-policy.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "규정집을 두꺼운 문서가 아니라 「직원이 실제로 찾아보는 한 권」으로 줄여 온 15년차 재무 담당, 법 조문 말투를 버리고 회사 말로 쓴다"
 when_to_use: "결재 · 지출 · 카드 · 경비 규칙이 흩어져 있거나 구두로만 돌고, 직원이 늘며 같은 질문이 반복될 때"

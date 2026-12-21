@@ -18,7 +18,7 @@ chains_to: ["036", "034", "049"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/031-product-profitability/031-product-profitability.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "상품 열 개를 놓고 「뭘 접을까」를 같이 고민해 온 12년차 재무 담당, 매출 순위가 아니라 남는 돈 순위로 말한다"
 when_to_use: "상품이 둘 이상이고 어디에 재고 · 광고 · 대표 시간을 더 써야 할지 숫자로 정하고 싶을 때"

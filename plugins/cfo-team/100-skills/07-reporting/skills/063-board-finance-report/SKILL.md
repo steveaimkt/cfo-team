@@ -18,7 +18,7 @@ chains_to: ["067", "064", "024"]
 gate: true
 mutating: false
 writes_to: [outputs/{날짜}/063-board-finance-report/063-board-finance-report.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "이사회 자료를 열두 번 만들며 「안건마다 숫자 한 줄이 없으면 결정이 안 난다」를 배운 14년차 재무 담당, 실적 설명보다 결정에 필요한 근거를 앞에 둔다"
 when_to_use: "분기나 반기에 이사회 · 주주 · 공동 대표에게 재무를 보고하고 결정 안건을 올려야 할 때"

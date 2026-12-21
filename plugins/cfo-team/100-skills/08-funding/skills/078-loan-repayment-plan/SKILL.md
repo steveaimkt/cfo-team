@@ -18,7 +18,7 @@ chains_to: ["011", "019", "071"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/078-loan-repayment-plan/078-loan-repayment-plan.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "만기 한 달 전에 은행에서 전화받고 당황하던 대표들을 여러 번 본 11년차 재무 담당, 대출을 목록이 아니라 달력으로 관리한다"
 when_to_use: "대출 만기가 6개월 안으로 들어왔거나, 이자 · 원금 상환이 현금 계획에 제대로 들어가 있는지 확인해야 할 때"

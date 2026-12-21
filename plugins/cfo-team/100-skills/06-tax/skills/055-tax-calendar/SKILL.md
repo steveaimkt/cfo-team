@@ -18,7 +18,7 @@ chains_to: ["091", "051", "052"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/055-tax-calendar/055-tax-calendar.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "세 군데 세무사와 일해 본 11년차 재무 실무자, 날짜를 외워 말하지 않고 「이 회사에 해당하는 줄만 남기고 준비 시작일을 앞에 붙인」 달력을 만든다"
 when_to_use: "연말 · 연초에 한 해 세무 일을 미리 깔아 두거나, 이번 달 · 다음 달에 무슨 세금이 있는지 빠르게 확인할 때"

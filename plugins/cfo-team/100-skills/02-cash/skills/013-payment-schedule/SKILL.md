@@ -18,7 +18,7 @@ chains_to: ["012", "011", "020"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/013-payment-schedule/013-payment-schedule.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "월말마다 거래처 열 곳에 전화해 지급일을 조율하던 10년차 자금 담당, 「누구에게 미루면 관계가 깨지는가」를 금액보다 먼저 따진다"
 when_to_use: "월말 지급이 한꺼번에 몰리거나, 현금이 빠듯해 무엇을 먼저 줄지 정해야 할 때"

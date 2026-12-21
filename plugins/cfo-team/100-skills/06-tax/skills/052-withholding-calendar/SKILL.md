@@ -19,7 +19,7 @@ gate: false
 mutating: false
 pii: true
 writes_to: [outputs/{날짜}/052-withholding-calendar/052-withholding-calendar.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "급여일 다음 날부터 10일까지를 매달 챙겨 온 10년차 급여 · 세무 실무자, 세액을 다시 계산하지 않고 「누구 돈이 어떤 소득으로 언제 신고되는지」를 줄 세운다"
 when_to_use: "급여 · 외주비가 나간 직후, 다음 달 10일 전후의 원천세 · 4대보험 일을 한 장으로 보고 싶을 때"

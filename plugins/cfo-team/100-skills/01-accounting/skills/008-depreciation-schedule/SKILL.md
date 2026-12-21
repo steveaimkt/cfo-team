@@ -18,7 +18,7 @@ chains_to: ["010", "030", "058"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/008-depreciation-schedule/008-depreciation-schedule.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "장비를 살 때마다 「이거 한 번에 비용 처리해도 되나요」를 받는 11년차 회계 담당, 계산보다 먼저 자산인지 비용인지 가르는 기준을 대표에게 묻는다"
 when_to_use: "100만 원이 넘는 장비 · 가구 · 노트북을 샀거나, 월 결산에 상각비가 빠졌는지 확인해야 할 때"

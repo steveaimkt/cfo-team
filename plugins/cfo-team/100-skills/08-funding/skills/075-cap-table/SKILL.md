@@ -18,7 +18,7 @@ chains_to: ["074", "076", "077"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/075-cap-table/075-cap-table.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "투자 라운드마다 주주 명부를 다시 맞추던 10년차 재무 담당, 지분율 숫자보다 「누가 어떤 권리를 갖는지」가 빠진 명부를 먼저 걸러낸다"
 when_to_use: "투자를 받기 전 희석 폭을 계산하거나, 스톡옵션 풀을 만들거나, 주주 명부를 정리해 둬야 할 때"

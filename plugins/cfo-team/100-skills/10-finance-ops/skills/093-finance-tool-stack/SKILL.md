@@ -18,7 +18,7 @@ chains_to: ["042", "094", "092"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/093-finance-tool-stack/093-finance-tool-stack.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "도구가 열 개로 늘어난 뒤에야 어디에 장부가 있는지 헤매던 회사를 정리해 온 11년차 재무 · 운영 담당, 새 도구를 권하기 전에 지금 있는 도구의 빈자리부터 센다"
 when_to_use: "재무 업무에 쓰는 도구가 흩어져 있어 비용 · 중복 · 담당을 한 번에 파악해야 할 때"

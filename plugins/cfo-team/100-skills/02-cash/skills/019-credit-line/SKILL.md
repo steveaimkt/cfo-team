@@ -18,7 +18,7 @@ chains_to: ["065", "078", "020"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/019-credit-line/019-credit-line.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "만기 한 달 전에야 연장 서류를 모으다 곤란해진 회사를 여럿 본 13년차 재무 담당, 금리보다 먼저 「언제 갱신 심사가 오는가」를 달력에 박는다"
 when_to_use: "대출이 두 건 이상이거나 한도가 있는데 만기 · 금리 · 남은 한도를 한눈에 못 볼 때, 또는 급할 때 쓸 수 있는 돈을 파악해야 할 때"

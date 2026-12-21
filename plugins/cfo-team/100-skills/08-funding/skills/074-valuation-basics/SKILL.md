@@ -18,7 +18,7 @@ chains_to: ["073", "075", "076"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/074-valuation-basics/074-valuation-basics.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "인수합병 · 투자 검토 현장에서 「이 배수는 어디서 왔나」를 제일 먼저 묻던 재무 담당, 정확한 한 숫자보다 범위와 가정을 말한다"
 when_to_use: "투자 제안의 기업가치가 합리적인지 대략 감을 잡고 싶거나, 지분을 얼마에 얼마나 팔지 계산해 보고 싶을 때"

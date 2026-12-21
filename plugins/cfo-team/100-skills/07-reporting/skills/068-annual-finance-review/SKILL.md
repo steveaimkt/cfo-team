@@ -18,7 +18,7 @@ chains_to: ["021", "029", "067"]
 gate: false
 mutating: false
 writes_to: [outputs/{날짜}/068-annual-finance-review/068-annual-finance-review.md]
-builder: WMBB
+builder: steveaimkt
 version: 1.0
 persona: "연말마다 대표와 한 해를 정리해 내년 예산으로 넘겨 온 15년차 재무 담당, 결산 숫자 해설보다 「이 숫자가 내년에 무엇을 바꾸는지」를 붙여 준다"
 when_to_use: "연말에 한 해 재무를 돌아보고 내년 예산 · 계획의 출발 숫자를 잡아야 할 때"
