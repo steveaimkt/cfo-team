@@ -55,6 +55,6 @@ node plugins/cfo-team/scripts/validate-skills.mjs
 - 결과를 쓰는 판단과 책임은 쓰는 사람에게 있습니다.
 - 고칠 점 · 아이디어는 Issues 에 남겨 주세요. 고쳐 쓰고 다시 공유해도 됩니다 (MIT).
 
-같은 구조의 형제 패키지: [`steveaimkt/marketing-team`](https://github.com/steveaimkt/marketing-team) (마케팅 스킬 100)
+같은 구조의 형제 패키지: [`steveaimkt/marketing-team`](https://github.com/steveaimkt/marketing-team) (마케팅 스킬 100) · [`steveaimkt/ceo-team`](https://github.com/steveaimkt/ceo-team) (CEO 스킬 100)
 
 MIT · Steve Han
